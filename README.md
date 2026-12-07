@@ -1,2 +1,3 @@
-# info
-Accord.Bible Info
+# Information
+
+AccordBible.org
