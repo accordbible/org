@@ -1,16 +1,33 @@
 # AccordBible (`accord.bible`)
 
-**AccordBible** (`accord.bible`) is a free, open-source, bilingual Scripture study platform and digital reader—home to the **Accord Bible Translation (ABT) / 同心聖經譯本**.
+**AccordBible** (`accord.bible`) is a free, open-source biblical scholarship, dataset, and Scripture study ecosystem—serving developers, scholars, churches, and everyday readers worldwide for non-commercial public use.
 
-Built for clarity, scholarly transparency, and universal accessibility, AccordBible unites original-language manuscript fidelity with clean English and Chinese Scripture study tools, dedicated entirely to non-commercial public use.
+Built for clarity, scholarly transparency, and universal accessibility, AccordBible unites **open-source Bible resources and datasets**, **original-language Bible translations (`ABT` / 同心聖經譯本)**, and **cross-platform Bible applications and APIs** (Desktop, Mobile, Web, and API) under one open public-stewardship mission.
 
 ---
 
 ## Core Project Pillars
 
-* **AccordBible Platform (`accord.bible`)**: The primary web, desktop, and mobile Scripture study application (formerly *BibleMate*).
-* **Accord Bible Translation (`ABT`) / 同心聖經譯本 (`accordbibletranslation.org`)**: An open-source, bilingual translation initiative bridging the Hebrew Masoretic texts, the Greek Septuagint, and the Greek New Testament into reverent, natural English and Chinese.
-* **Non-Commercial Public Stewardship**: All texts, tools, and digital editions are freely offered without paywalls or commercial barriers (`免費開放，作非商業用途`).
+1. **Open Bible Resources & Datasets ([github.com/accordbible](https://github.com/accordbible))**
+   High-quality, open-source biblical datasets and digital Bible tools built for developers, researchers, and scholars—including Hebrew and Greek textual corpora, lexical and morphological resources, cross-reference data, and developer-ready tooling.
+
+2. **Bible Translations from the Original Texts ([accordbibletranslation.org](https://accordbibletranslation.org))**
+   The **Accord Bible Translation (`ABT`) / 同心聖經譯本**—an open-source, bilingual translation initiative bridging the Hebrew Masoretic texts, the Greek Septuagint, and the Greek New Testament into reverent, natural English and Chinese.
+
+3. **Bible Applications & APIs ([accord.bible](https://accord.bible))**
+   Cross-platform Scripture study applications and developer services across **Desktop, Mobile, Web, and API** (formerly *BibleMate*), bringing original-language manuscript fidelity and clean English/Chinese study tools to everyone.
+
+* **Non-Commercial Public Stewardship:** All datasets, Bible resources, translations, applications, and APIs are freely offered without paywalls or commercial barriers (`免費開放，作非商業用途`).
+
+---
+
+## GitHub Organization (`github.com/accordbible`)
+
+All public repositories for the AccordBible ecosystem are hosted at **[https://github.com/accordbible](https://github.com/accordbible)**, organized to share:
+* **Bible Datasets & Corpora** — Original-language Hebrew & Greek datasets, lexical/morphological data, and structured biblical resources.
+* **Digital Bible Tools** — Open-source utilities, parsers, and scholarly tooling for developers and researchers.
+* **Translations** — Source texts, release editions, and textual notes for the **Accord Bible Translation (`ABT`) / 同心聖經譯本**.
+* **Applications & APIs** — Source repositories for the **Desktop, Mobile, Web, and API** platforms.
 
 ---
 
@@ -29,6 +46,7 @@ Built for clarity, scholarly transparency, and universal accessibility, AccordBi
 
 ## Official Links
 
-* **Primary App & Platform:** [https://accord.bible](https://accord.bible)
+* **GitHub Organization (Datasets, Resources, Apps & Translations):** [https://github.com/accordbible](https://github.com/accordbible)
+* **Primary App & API Platform:** [https://accord.bible](https://accord.bible)
 * **Translation & Scholarship Portal:** [https://accordbibletranslation.org](https://accordbibletranslation.org)
 * **Secondary / Canonical Redirects:** `accordbible.org` · `accordbible.com` · `biblemate.ai`
