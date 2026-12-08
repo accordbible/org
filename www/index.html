@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AccordBible (accord.bible) — Open Bible Resources, ABT Translation &amp; Cross-Platform Apps</title>
+  <meta name="description"
+    content="AccordBible (accord.bible) serves developers, scholars, and readers with open-source Hebrew &amp; Greek Bible datasets, the Accord Bible Translation (ABT / 同心聖經譯本), and cross-platform Bible applications and APIs." />
+  <link rel="canonical" href="https://accord.bible/" />
+  <link rel="icon" type="image/jpeg" href="assets/icons/003-MinimalistBrandSymbolFavicon.jpeg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body data-lang="en">
+
+  <!-- Rebrand Notice Bar -->
+  <div class="top-notice">
+    <span data-i18n-en>
+      <strong>BibleMate is now AccordBible (accord.bible)</strong> — Unifying open Bible datasets on <a
+        href="https://github.com/accordbible" target="_blank" rel="noopener">github.com/accordbible</a>, the
+      <strong>Accord Bible Translation (ABT)</strong>, and cross-platform apps.
+    </span>
+    <span data-i18n-zh>
+      <strong>BibleMate 已正式更名為 AccordBible（accord.bible）</strong> — 整合 <a href="https://github.com/accordbible"
+        target="_blank" rel="noopener">github.com/accordbible</a> 開源聖經數據、<strong>同心聖經譯本（ABT）</strong>與跨平台研經工具。
+    </span>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" aria-label="AccordBible Home">
+        <img src="assets/icons/003-MinimalistBrandSymbolFavicon.jpeg" alt="AccordBible Brand Symbol"
+          class="brand-icon" />
+        <div class="brand-text">
+          <span class="brand-name">AccordBible</span>
+          <span class="brand-domain">accord.bible</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#resources">
+              <span data-i18n-en>Resources &amp; Datasets</span>
+              <span data-i18n-zh>聖經資源與數據集</span>
+            </a>
+          </li>
+          <li>
+            <a href="#translation">
+              <span data-i18n-en>ABT Translation</span>
+              <span data-i18n-zh>同心聖經譯本</span>
+            </a>
+          </li>
+          <li>
+            <a href="#applications">
+              <span data-i18n-en>Apps &amp; APIs</span>
+              <span data-i18n-zh>應用程式與 API</span>
+            </a>
+          </li>
+          <li>
+            <a href="#stewardship">
+              <span data-i18n-en>Stewardship</span>
+              <span data-i18n-zh>非商業開源</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-set-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="zh">繁中</button>
+        </div>
+        <a href="https://github.com/accordbible" target="_blank" rel="noopener" class="btn btn-gold btn-sm">
+          <span>GitHub</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span data-i18n-en>Open-Source Biblical Ecosystem · Non-Commercial Public Use</span>
+              <span data-i18n-zh>開源聖經學術生態 · 免費開放，作非商業用途</span>
+            </div>
+
+            <h1>
+              <span data-i18n-en>Original-Text Scripture, <span class="gold-accent">Open Datasets</span> &amp;
+                Cross-Platform Study.</span>
+              <span data-i18n-zh>回歸原典的<span class="gold-accent">聖經數據資源</span>、雙語譯本與跨平台研經。</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              <span data-i18n-en>
+                <strong>AccordBible</strong> (<code>accord.bible</code>) serves developers, scholars, churches, and
+                everyday readers worldwide—uniting high-quality Hebrew &amp; Greek datasets, the <strong>Accord Bible
+                  Translation (ABT)</strong>, and free Desktop, Mobile, Web, and API tools.
+              </span>
+              <span data-i18n-zh>
+                <strong>AccordBible</strong>（<code>accord.bible</code>）致力服務全球開發者、學者、教會與普羅讀者——匯聚高品質希伯來文與希臘文聖經數據集、<strong>同心聖經譯本（ABT）</strong>，以及跨平台桌面、流動、網頁應用程式與
+                API。
+              </span>
+            </p>
+
+            <div class="hero-cta">
+              <a href="https://github.com/accordbible" target="_blank" rel="noopener" class="btn btn-gold">
+                <span data-i18n-en>Explore Resources on GitHub</span>
+                <span data-i18n-zh>前往 GitHub 探索資源庫</span>
+              </a>
+              <a href="#translation" class="btn btn-outline-gold">
+                <span data-i18n-en>Read ABT Preface</span>
+                <span data-i18n-zh>閱讀譯本序言</span>
+              </a>
+              <a href="#applications" class="btn btn-outline-light">
+                <span data-i18n-en>Apps &amp; Developer API</span>
+                <span data-i18n-zh>應用程式與 API</span>
+              </a>
+            </div>
+
+            <div class="hero-meta">
+              <span><strong>Hebrew · Aramaic · Greek</strong></span>
+              <span><strong>English &amp; Multilingual (EN · 繁中)</strong></span>
+              <span><strong>CC BY-NC-SA 4.0 · Non-Commercial</strong></span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="flagship-frame">
+              <img src="assets/icons/001-MainFlagAppIcon.jpeg"
+                alt="AccordBible Flagship Emblem — Open Codex, Ascending A, and Heart-Woven Ribbons" />
+              <div class="flagship-caption">
+                <span>AccordBible · 同心聖經</span>
+                <code>github.com/accordbible</code>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick 3-Pillar Strip -->
+        <div class="pillars-strip">
+          <a href="#resources" class="pillar-pill">
+            <div class="pillar-num">Pillar 01 · Developers &amp; Scholars</div>
+            <h3>
+              <span data-i18n-en>Bible Resources &amp; Datasets</span>
+              <span data-i18n-zh>聖經資源與數據集</span>
+            </h3>
+            <p>
+              <span data-i18n-en>Hebrew &amp; Greek corpora, lexical &amp; morphological datasets, and digital Bible
+                tools hosted on GitHub.</span>
+              <span data-i18n-zh>託管於 GitHub 的希伯來文與希臘文語料、詞彙形態數據集與數碼聖經工具。</span>
+            </p>
+          </a>
+
+          <a href="#translation" class="pillar-pill">
+            <div class="pillar-num">Pillar 02 · Original Texts</div>
+            <h3>
+              <span data-i18n-en>Accord Bible Translation (ABT)</span>
+              <span data-i18n-zh>同心聖經譯本（ABT）</span>
+            </h3>
+            <p>
+              <span data-i18n-en>Multilingual translation (beginning with English &amp; Chinese) faithful to the
+                Masoretic Text, Septuagint, and Greek NT.</span>
+              <span data-i18n-zh>忠於希伯來文馬所拉文本、七十士譯本及新約希臘文的多語譯本（首階段以英文及中文為核心）。</span>
+            </p>
+          </a>
+
+          <a href="#applications" class="pillar-pill">
+            <div class="pillar-num">Pillar 03 · Cross-Platform</div>
+            <h3>
+              <span data-i18n-en>Bible Applications &amp; APIs</span>
+              <span data-i18n-zh>聖經應用程式與 API</span>
+            </h3>
+            <p>
+              <span data-i18n-en>Unified Scripture study across Desktop, Mobile, Web, and open developer APIs (formerly
+                BibleMate).</span>
+              <span data-i18n-zh>涵蓋桌面版、流動版、網頁版及開發者 API 的跨平台研經系統（前身為 BibleMate）。</span>
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillar 1: Bible Resources & Datasets -->
+    <section id="resources" class="section section-midnight">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Pillar 01 · Open-Source Treasures</span>
+          <h2 class="section-title">
+            <span data-i18n-en>High-Quality Bible Resources &amp; Datasets</span>
+            <span data-i18n-zh>高品質開源聖經資源與數據集</span>
+          </h2>
+          <p class="section-lead">
+            <span data-i18n-en>
+              Built for developers, biblical scholars, and digital humanities researchers. Explore structured
+              original-language texts, lexical databases, and open-source tools curated at
+              <code>github.com/accordbible</code>.
+            </span>
+            <span data-i18n-zh>
+              專為程式開發者、聖經學者與數碼人文研究者打造。於 <code>github.com/accordbible</code> 探索結構化原文語料、詞彙形態數據庫與開源數碼聖經工具。
+            </span>
+          </p>
+        </div>
+
+        <div class="resources-banner reveal">
+          <img src="assets/icons/005-OpenSourceRepository.jpeg" alt="AccordBible GitHub Open-Source Repository Icon"
+            class="resources-banner-icon" />
+          <div>
+            <h3>
+              <span data-i18n-en>Hosted Openly at github.com/accordbible</span>
+              <span data-i18n-zh>全面開源託管於 github.com/accordbible</span>
+            </h3>
+            <p>
+              <span data-i18n-en>Our GitHub organization serves as the public hub for all datasets, digital Bible tools,
+                translation source files, and application repositories.</span>
+              <span data-i18n-zh>我們的 GitHub 組織為公眾提供所有聖經數據集、數碼工具、譯本原始文本與應用程式儲存庫。</span>
+            </p>
+          </div>
+          <a href="https://github.com/accordbible" target="_blank" rel="noopener" class="btn btn-gold">
+            <span data-i18n-en>Visit @accordbible →</span>
+            <span data-i18n-zh>前往 @accordbible →</span>
+          </a>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter Bible Resources">
+          <button type="button" class="filter-tab active" data-filter="all">
+            <span data-i18n-en>All Resources</span>
+            <span data-i18n-zh>全部資源</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="datasets">
+            <span data-i18n-en>Hebrew &amp; Greek Datasets</span>
+            <span data-i18n-zh>希伯來文與希臘文數據</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="lexical">
+            <span data-i18n-en>Lexical &amp; Study Data</span>
+            <span data-i18n-zh>詞彙與研經數據庫</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="tools">
+            <span data-i18n-en>Digital Bible Tools</span>
+            <span data-i18n-zh>數碼聖經工具</span>
+          </button>
+        </div>
+
+        <div class="cards-grid-2">
+          <article class="resource-card reveal" data-category="datasets">
+            <div>
+              <span class="card-tag">Hebrew &amp; Aramaic</span>
+              <h4>
+                <span data-i18n-en>Hebrew Masoretic &amp; Morphological Corpora</span>
+                <span data-i18n-zh>希伯來文馬所拉文本與形態語料</span>
+              </h4>
+              <p>
+                <span data-i18n-en>Clean, machine-readable Hebrew and Aramaic Old Testament datasets with vowel points,
+                  cantillation marks, lemma mappings, and morphological parsing for linguistic and exegetical
+                  software.</span>
+                <span data-i18n-zh>結構清晰、支援程式讀取的舊約希伯來文與亞蘭文數據集，包含母音符號、重音標記、詞根對照與形態分析，適合語言學與釋經軟體開發。</span>
+              </p>
+            </div>
+            <ul class="card-specs">
+              <li>WLC / Masoretic</li>
+              <li>Morphology</li>
+              <li>JSON / SQLite</li>
+            </ul>
+          </article>
+
+          <article class="resource-card reveal" data-category="datasets">
+            <div>
+              <span class="card-tag">Koine Greek</span>
+              <h4>
+                <span data-i18n-en>Greek Septuagint (LXX) &amp; New Testament Datasets</span>
+                <span data-i18n-zh>希臘文七十士譯本（LXX）與新約數據集</span>
+              </h4>
+              <p>
+                <span data-i18n-en>Parallel Greek textual corpora uniting the Septuagint and Greek New Testament with
+                  verse-aligned indexing, Strong’s / lemma references, and apparatus-ready metadata.</span>
+                <span data-i18n-zh>整合七十士譯本與新約希臘文的平行文本語料，具備經節對齊索引、Strong’s / 原文詞元編號與文本校勘元數據。</span>
+              </p>
+            </div>
+            <ul class="card-specs">
+              <li>LXX + Greek NT</li>
+              <li>Lemmatized</li>
+              <li>Verse-Aligned</li>
+            </ul>
+          </article>
+
+          <article class="resource-card reveal" data-category="lexical">
+            <div>
+              <span class="card-tag">Lexical &amp; Cross-Reference</span>
+              <h4>
+                <span data-i18n-en>Bilingual Lexicons, Concordances &amp; Cross-References</span>
+                <span data-i18n-zh>雙語原文詞典、經文彙編與串珠數據</span>
+              </h4>
+              <p>
+                <span data-i18n-en>Structured lexical definitions, semantic domains, inter-testamental quotation links,
+                  and thematic cross-references designed to power fast search and deep word study.</span>
+                <span data-i18n-zh>包含結構化原文詞義解釋、語意場分類、新舊約引文連結及主題串珠索引，助力高效檢索與深度字詞研讀。</span>
+              </p>
+            </div>
+            <ul class="card-specs">
+              <li>EN / 繁中 Glosses</li>
+              <li>Cross-Refs</li>
+              <li>Open Attribution</li>
+            </ul>
+          </article>
+
+          <article class="resource-card reveal" data-category="tools">
+            <div>
+              <span class="card-tag">Developer Tooling</span>
+              <h4>
+                <span data-i18n-en>Digital Bible Tools, Parsers &amp; Formatting Utilities</span>
+                <span data-i18n-zh>數碼聖經工具、解析器與格式轉換套件</span>
+              </h4>
+              <p>
+                <span data-i18n-en>Open-source scripts, scripture reference parsers, text normalization libraries, and
+                  export pipelines enabling developers to build Bible apps, bots, and scholarly workflows.</span>
+                <span data-i18n-zh>開源腳本、經文引用解析器、文本正規化函式庫與匯出管線，協助開發者快速建置聖經應用、機械人與學術研究流程。</span>
+              </p>
+            </div>
+            <ul class="card-specs">
+              <li>Python / JS / CLI</li>
+              <li>Reference Parser</li>
+              <li>Non-Commercial</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillar 2: Accord Bible Translation (ABT) -->
+    <section id="translation" class="section section-parchment">
+      <div class="container">
+        <div class="translation-intro reveal">
+          <div class="abt-emblem-card">
+            <img src="assets/icons/002-TranslationEditionIcon.jpeg"
+              alt="Accord Bible Translation (ABT) / 同心聖經譯本 Emblem" />
+            <span>accordbibletranslation.org · ABT / 同心聖經譯本</span>
+          </div>
+
+          <div>
+            <span class="section-kicker">Pillar 02 · Original-Text Translation</span>
+            <h2 class="section-title">
+              <span data-i18n-en>Accord Bible Translation (ABT)</span>
+              <span data-i18n-zh>同心聖經譯本（Accord Bible Translation, ABT）</span>
+            </h2>
+            <p class="section-lead">
+              <span data-i18n-en>
+                Returning directly to the original Hebrew, Aramaic, and Greek sources to render Scripture with clarity,
+                accuracy, and reverence—allowing the ancient languages to speak in natural, resonant harmony across
+                English and non-English editions, beginning with English and Chinese.
+              </span>
+              <span data-i18n-zh>
+                直接回歸希伯來文、亞蘭文與希臘文原典，以清晰、準確與敬畏之心忠實呈現經文，讓古老聖言在英語與非英語譯本（首階段以英文及中文為核心）之中自然流露、和諧共鳴。
+              </span>
+            </p>
+
+            <div class="source-pillars">
+              <div class="source-box">
+                <strong>Masoretic Text</strong>
+                <span data-i18n-en>Ancient Hebrew &amp; Aramaic witness</span>
+                <span data-i18n-zh>希伯來文與亞蘭文馬所拉文本</span>
+              </div>
+              <div class="source-box">
+                <strong>Greek Septuagint</strong>
+                <span data-i18n-en>Historic Greek Old Testament heritage</span>
+                <span data-i18n-zh>希臘文七十士譯本傳統</span>
+              </div>
+              <div class="source-box">
+                <strong>Greek New Testament</strong>
+                <span data-i18n-en>Living apostolic witness in Koine Greek</span>
+                <span data-i18n-zh>新約通用希臘文原典見證</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Bilingual Preface Reader -->
+        <div class="preface-reader reveal">
+          <div class="preface-toolbar">
+            <div class="preface-toolbar-title">
+              <span data-i18n-en>Official Translation Preface</span>
+              <span data-i18n-zh>同心聖經譯本官方序言</span>
+            </div>
+            <div class="preface-tabs" role="tablist" aria-label="Preface Language View">
+              <button type="button" class="preface-tab active" data-preface="en">English</button>
+              <button type="button" class="preface-tab" data-preface="zh">繁體中文</button>
+              <button type="button" class="preface-tab" data-preface="bilingual">Side-by-Side 雙語對照</button>
+            </div>
+          </div>
+
+          <div class="preface-body">
+            <!-- English Only -->
+            <div class="preface-panel active" id="preface-en">
+              <div class="preface-col">
+                <h4>Preface to the Accord Bible Translation (ABT)</h4>
+                <p>Scripture speaks with one unified voice across centuries, languages, and covenants. The
+                  <strong>Accord Bible Translation (ABT)</strong> takes its name from this sacred harmony—our commitment
+                  to bringing the translated text into faithful agreement with its original inspired sources, and
+                  uniting readers across English and non-English languages in a shared encounter with God’s Word.
+                </p>
+                <p>From the ancient Hebrew Masoretic texts and the Greek Septuagint to the living witness of the Greek
+                  New Testament, every book of the canon contributes to a single, coherent story of redemption. Rather
+                  than treating any single textual stream in isolation, the Accord Bible Translation honours the full
+                  breadth of the biblical manuscript heritage. By returning directly to the original Hebrew, Aramaic,
+                  and Greek sources, our goal is not to impose novelty, but to render the text with clarity, accuracy,
+                  and reverence—allowing the ancient languages to speak in natural, resonant harmony across English and
+                  non-English editions, beginning with English and Chinese.</p>
+                <p>We also believe that the Word of God—along with the foundational datasets and scholarly tools that
+                  illuminate it—belongs to the whole world as a shared inheritance, free from commercial barriers. Built
+                  upon open-source resources and governed by transparent scholarly attribution, the Accord Bible
+                  Translation and its underlying linguistic datasets are dedicated to the public good and offered freely
+                  for non-commercial use. Every edition and dataset is openly available so that developers, scholars,
+                  churches, and everyday readers everywhere may study, share, and build upon the text without
+                  restriction—bringing hearts and minds into deeper accord with the truth of Scripture.</p>
+              </div>
+            </div>
+
+            <!-- Traditional Chinese Only -->
+            <div class="preface-panel" id="preface-zh">
+              <div class="preface-col zh-col">
+                <h4>同心聖經譯本（Accord Bible Translation, ABT）序言</h4>
+                <p>聖經跨越世紀、語言與聖約，始終以合一的聲音向世人說話。<strong>同心聖經譯本（Accord Bible Translation，簡稱
+                    ABT）</strong>正是源於這份神聖的契合——我們致力於使譯文與受感默示的原文達致忠實的一致，並讓英語及非英語世界各地的讀者在神的話語中同心相遇。</p>
+                <p>
+                  從古老的希伯來文馬所拉文本、希臘文七十士譯本，到新約希臘文的生命見證，正典中的每一卷書都共同編織出完整而連貫的救贖歷史。同心聖經譯本並不孤立地看待任何單一文本脈絡，而是尊崇聖經抄本傳承的整全廣度。透過直接回歸希伯來文、亞蘭文與希臘文原典，我們的目標不在於標新立異，而是以清晰、準確與敬畏之心忠實呈現經文，讓古老的聖言在英語與非英語譯本（首階段以英文及中文為核心）之中自然流露、和諧共鳴。
+                </p>
+                <p>
+                  我們深信，神的話語——連同闡明聖經的基礎原文數據集與學術工具——皆是全人類共同的產業，不應受商業藩籬所限。本譯本及相關語言數據庫建基於開源資源，並秉持透明嚴謹的學術出處標示，全然奉獻予公眾福祉，免費開放，作非商業用途。所有譯本與數據資源均公開提供，讓世界各地的開發者、學者、教會與普羅讀者皆能自由研讀、分享與應用，使人心與意念更深地與聖經真理同心同行。
+                </p>
+              </div>
+            </div>
+
+            <!-- Side-by-Side Bilingual -->
+            <div class="preface-panel bilingual-split" id="preface-bilingual">
+              <div class="preface-col">
+                <h4>English Preface</h4>
+                <p>Scripture speaks with one unified voice across centuries, languages, and covenants. The
+                  <strong>Accord Bible Translation (ABT)</strong> takes its name from this sacred harmony—our commitment
+                  to bringing the translated text into faithful agreement with its original inspired sources, and
+                  uniting readers across English and non-English languages in a shared encounter with God’s Word.
+                </p>
+                <p>From the ancient Hebrew Masoretic texts and the Greek Septuagint to the living witness of the Greek
+                  New Testament, every book of the canon contributes to a single, coherent story of redemption. Rather
+                  than treating any single textual stream in isolation, the Accord Bible Translation honours the full
+                  breadth of the biblical manuscript heritage. By returning directly to the original Hebrew, Aramaic,
+                  and Greek sources, our goal is not to impose novelty, but to render the text with clarity, accuracy,
+                  and reverence—allowing the ancient languages to speak in natural, resonant harmony across English and
+                  non-English editions, beginning with English and Chinese.</p>
+                <p>We also believe that the Word of God—along with the foundational datasets and scholarly tools that
+                  illuminate it—belongs to the whole world as a shared inheritance, free from commercial barriers. Built
+                  upon open-source resources and governed by transparent scholarly attribution, the Accord Bible
+                  Translation and its underlying linguistic datasets are dedicated to the public good and offered freely
+                  for non-commercial use.</p>
+              </div>
+              <div class="preface-col zh-col">
+                <h4>繁體中文序言</h4>
+                <p>聖經跨越世紀、語言與聖約，始終以合一的聲音向世人說話。<strong>同心聖經譯本（Accord Bible Translation，簡稱
+                    ABT）</strong>正是源於這份神聖的契合——我們致力於使譯文與受感默示的原文達致忠實的一致，並讓英語及非英語世界各地的讀者在神的話語中同心相遇。</p>
+                <p>
+                  從古老的希伯來文馬所拉文本、希臘文七十士譯本，到新約希臘文的生命見證，正典中的每一卷書都共同編織出完整而連貫的救贖歷史。同心聖經譯本並不孤立地看待任何單一文本脈絡，而是尊崇聖經抄本傳承的整全廣度。透過直接回歸希伯來文、亞蘭文與希臘文原典，我們的目標不在於標新立異，而是以清晰、準確與敬畏之心忠實呈現經文，讓古老的聖言在英語與非英語譯本（首階段以英文及中文為核心）之中自然流露、和諧共鳴。
+                </p>
+                <p>
+                  我們深信，神的話語——連同闡明聖經的基礎原文數據集與學術工具——皆是全人類共同的產業，不應受商業藩籬所限。本譯本及相關語言數據庫建基於開源資源，並秉持透明嚴謹的學術出處標示，全然奉獻予公眾福祉，免費開放，作非商業用途。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillar 3: Bible Applications & APIs -->
+    <section id="applications" class="section section-navy">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Pillar 03 · Software &amp; Developer Services</span>
+          <h2 class="section-title">
+            <span data-i18n-en>Bible Applications &amp; APIs (accord.bible)</span>
+            <span data-i18n-zh>跨平台聖經應用程式與 API（accord.bible）</span>
+          </h2>
+          <p class="section-lead">
+            <span data-i18n-en>
+              Formerly <em>BibleMate</em>, the AccordBible application suite brings original-language manuscripts,
+              bilingual translations, audio playback, and fast search to every screen and developer workflow.
+            </span>
+            <span data-i18n-zh>
+              前身為 <em>BibleMate</em>，AccordBible 應用程式系列將原文抄本、雙語譯本、語音朗讀與高速檢索帶到每一個螢幕與開發者工作流程中。
+            </span>
+          </p>
+        </div>
+
+        <div class="apps-showcase">
+          <div class="app-platform-card reveal">
+            <span class="platform-badge">DESKTOP</span>
+            <h4>
+              <span data-i18n-en>Desktop Suite</span>
+              <span data-i18n-zh>桌面版研經軟體</span>
+            </h4>
+            <p>
+              <span data-i18n-en>Deep offline-ready Scripture study for macOS, Windows, and Linux with multi-pane
+                parallel texts and lexical tools.</span>
+              <span data-i18n-zh>支援 macOS、Windows 與 Linux 的離線深度研經軟體，提供多欄平行經文與原文詞典工具。</span>
+            </p>
+          </div>
+
+          <div class="app-platform-card reveal">
+            <span class="platform-badge">MOBILE</span>
+            <h4>
+              <span data-i18n-en>iOS &amp; Android</span>
+              <span data-i18n-zh>流動裝置應用</span>
+            </h4>
+            <p>
+              <span data-i18n-en>Clean, distraction-free mobile reading with instant word lookup, bilingual
+                comparison, and audio Scripture playback.</span>
+              <span data-i18n-zh>簡潔專注的流動閱讀體驗，支援即時原文字詞查詢、多語對照與語音聽經。</span>
+            </p>
+          </div>
+
+          <div class="app-platform-card reveal">
+            <span class="platform-badge">WEB</span>
+            <h4>
+              <span data-i18n-en>Web Platform</span>
+              <span data-i18n-zh>網頁版研經平台</span>
+            </h4>
+            <p>
+              <span data-i18n-en>Zero-install browser reader at <code>accord.bible</code> for instant access to ABT,
+                original texts, and study notes anywhere.</span>
+              <span data-i18n-zh>免安裝瀏覽器平台（<code>accord.bible</code>），隨時隨地即時查閱同心聖經譯本、原文與研經筆記。</span>
+            </p>
+          </div>
+
+          <div class="app-platform-card reveal">
+            <span class="platform-badge">API</span>
+            <h4>
+              <span data-i18n-en>Developer API</span>
+              <span data-i18n-zh>開放開發者 API</span>
+            </h4>
+            <p>
+              <span data-i18n-en>Structured HTTP/JSON endpoints serving verses, ABT translations, Hebrew/Greek
+                morphology, and cross-references.</span>
+              <span data-i18n-zh>提供結構化 HTTP/JSON 介面，存取經文、ABT 譯本、希伯來文與希臘文形態分析及串珠資料。</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="module-strip">
+          <div class="module-card reveal">
+            <img src="assets/icons/004-DesktopAppIcon.jpeg" alt="Desktop Application Badge" />
+            <div>
+              <h5>
+                <span data-i18n-en>Parallel Study Workspace</span>
+                <span data-i18n-zh>平行對照研經空間</span>
+              </h5>
+              <p>
+                <span data-i18n-en>Compare Hebrew, Greek, English, and Chinese side-by-side with synchronized verse
+                  navigation.</span>
+                <span data-i18n-zh>希伯來文、希臘文、英文與中文同步對照，經節聯動瀏覽。</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="module-card reveal">
+            <img src="assets/icons/007-ReadTextMode.jpeg" alt="Clean Reader Mode Icon" />
+            <div>
+              <h5>
+                <span data-i18n-en>Pure Reader Mode</span>
+                <span data-i18n-zh>純淨閱讀模式</span>
+              </h5>
+              <p>
+                <span data-i18n-en>Contemplative, typographically balanced reading view designed for devotional
+                  focus.</span>
+                <span data-i18n-zh>專為靈修與專注讀經設計的優雅排版與無干擾閱讀介面。</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="module-card reveal">
+            <img src="assets/icons/006-AudioBibleListening.jpeg" alt="Audio Bible Listening Icon" />
+            <div>
+              <h5>
+                <span data-i18n-en>Audio Bible &amp; TTS</span>
+                <span data-i18n-zh>有聲聖經與語音朗讀</span>
+              </h5>
+              <p>
+                <span data-i18n-en>Listen to Scripture on the go with chapter playback and multilingual text-to-speech
+                  support.</span>
+                <span data-i18n-zh>支援章節連續播放與多語言文字轉語音朗讀，隨時隨地聆聽聖言。</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Non-Commercial Stewardship & Domain Architecture -->
+    <section id="stewardship" class="section section-midnight">
+      <div class="container">
+        <div class="stewardship-box reveal">
+          <img src="assets/icons/008-CommunitySharedHeart.jpeg" alt="Community Shared Heart (同心) Icon"
+            class="stewardship-icon" />
+          <div>
+            <span class="section-kicker">CC BY-NC-SA 4.0 · Non-Commercial Public Stewardship · 免費開放，作非商業用途</span>
+            <h2 class="section-title">
+              <span data-i18n-en>Dedicated Entirely to the Public Good</span>
+              <span data-i18n-zh>全然奉獻予公眾福祉</span>
+            </h2>
+            <p class="section-lead">
+              <span data-i18n-en>
+                Licensed under <strong>CC BY-NC-SA 4.0</strong>—every dataset, translation release, digital Bible tool,
+                application, and API under AccordBible is free from paywalls and commercial exploitation.
+              </span>
+              <span data-i18n-zh>
+                採用 <strong>CC BY-NC-SA 4.0</strong> 授權——AccordBible 旗下所有數據集、譯本發布、數碼工具、應用程式與 API 皆不設付費牆，亦不作商業牟利。
+              </span>
+            </p>
+
+            <div class="stewardship-terms">
+              <div class="term-item">
+                <strong data-i18n-en>1. Free &amp; Open Access</strong>
+                <strong data-i18n-zh>1. 免費與公開取用</strong>
+                <span data-i18n-en>Free for personal study, church ministry, teaching, research, and software
+                  development.</span>
+                <span data-i18n-zh>免費供個人研經、教會牧養、教學、學術研究與軟體開發使用。</span>
+              </div>
+              <div class="term-item">
+                <strong data-i18n-en>2. Scholarly Transparency</strong>
+                <strong data-i18n-zh>2. 原文出處與透明性</strong>
+                <span data-i18n-en>Full source credits and textual notes maintained publicly at
+                  github.com/accordbible.</span>
+                <span data-i18n-zh>所有原文出處與譯註均公開保存於 github.com/accordbible。</span>
+              </div>
+              <div class="term-item">
+                <strong data-i18n-en>3. Attribution &amp; Sharing</strong>
+                <strong data-i18n-zh>3. 標明出處與分享</strong>
+                <span data-i18n-en>Share and adapt freely for non-commercial use with attribution and change
+                  notes.</span>
+                <span data-i18n-zh>非商業用途下可自由引用與衍生，請標明出處並註明更動。</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Domain & Hub Map -->
+        <div class="section-header centered reveal">
+          <span class="section-kicker">Ecosystem Architecture</span>
+          <h2 class="section-title">
+            <span data-i18n-en>Official Hubs &amp; Canonical Domains</span>
+            <span data-i18n-zh>官方平台與網域架構</span>
+          </h2>
+        </div>
+
+        <div class="domain-grid">
+          <a href="https://github.com/accordbible" target="_blank" rel="noopener" class="domain-card reveal">
+            <span class="domain-url">github.com/accordbible</span>
+            <h5>
+              <span data-i18n-en>Open-Source Resources &amp; Code Hub</span>
+              <span data-i18n-zh>開源資源與程式碼總庫</span>
+            </h5>
+            <p>
+              <span data-i18n-en>Central GitHub organization hosting Hebrew &amp; Greek datasets, digital Bible tools,
+                apps, and ABT sources.</span>
+              <span data-i18n-zh>託管希伯來文與希臘文數據集、數碼聖經工具、應用程式及 ABT 原始檔。</span>
+            </p>
+          </a>
+
+          <a href="https://accord.bible" target="_blank" rel="noopener" class="domain-card reveal">
+            <span class="domain-url">accord.bible</span>
+            <h5>
+              <span data-i18n-en>Primary App &amp; API Platform</span>
+              <span data-i18n-zh>主要應用程式與 API 平台</span>
+            </h5>
+            <p>
+              <span data-i18n-en>Canonical home for the AccordBible web, desktop, mobile, and API suite (with redirects
+                from accordbible.org, .com &amp; biblemate.ai).</span>
+              <span data-i18n-zh>AccordBible 網頁、桌面、流動及 API 官方入口（accordbible.org / .com 與 biblemate.ai 自動轉址至此）。</span>
+            </p>
+          </a>
+
+          <a href="https://accordbibletranslation.org" target="_blank" rel="noopener" class="domain-card reveal">
+            <span class="domain-url">accordbibletranslation.org</span>
+            <h5>
+              <span data-i18n-en>Translation &amp; Scholarship Portal</span>
+              <span data-i18n-zh>譯本與學術門戶網站</span>
+            </h5>
+            <p>
+              <span data-i18n-en>Dedicated home for the Accord Bible Translation (ABT) / 同心聖經譯本, prefaces, and
+                manuscript notes.</span>
+              <span data-i18n-zh>同心聖經譯本（ABT）專屬網站，收錄譯本序言、原文出處與版本發布。</span>
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="brand-link">
+          <img src="assets/icons/003-MinimalistBrandSymbolFavicon.jpeg" alt="AccordBible" class="brand-icon" />
+          <div class="brand-text">
+            <span class="brand-name">AccordBible</span>
+            <span class="brand-domain">accord.bible · 同心聖經譯本 (ABT)</span>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://github.com/accordbible" target="_blank" rel="noopener">GitHub (@accordbible)</a>
+          <a href="https://accord.bible" target="_blank" rel="noopener">accord.bible</a>
+          <a href="https://accordbibletranslation.org" target="_blank" rel="noopener">accordbibletranslation.org</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="cc-license">
+          <a href="https://accord.bible">AccordBible</a> © 2026 by <a href="https://github.com/accordbible">AccordBible
+            Team</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons
+            Attribution-NonCommercial-ShareAlike 4.0 International</a><img
+            src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt=""
+            style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
+            src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt=""
+            style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
+            src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt=""
+            style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
+            src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt=""
+            style="max-width: 1em;max-height:1em;margin-left: .2em;">
+        </span>
+        <span>Hebrew Masoretic · Greek Septuagint · Greek New Testament</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
